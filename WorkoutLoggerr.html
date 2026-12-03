@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="WorkoutLogger.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <h1 class="logo">CoreNest</h1>
+      </div>
+
+      <input type = "checkbox" id = "click">
+      <label for = "click" class = "check">
+        <i class="fa-solid fa-bars"></i>
+      </label>
+
+      <div class="nav-right">
+        <a href="Reviews.html" class = "navRight">Testimonials</a>
+        <a href="Featuress.html" class = "navRight">Features</a>
+        <a href="WeightLogger.html" class = "navRight">Progress Tracker</a>
+        <a href="WorkoutLoggerr.html" class = "navRight">Log Workouts</a>
+
+        <div class="profile-menu">
+          <img src="images/icons8-human-head-48.png" alt="Profile" class="profile-pic" id="profileToggle">
+          <div class="dropdown" id="profileDropdown">
+            <a href="profile.html" id = "my-profile" class = "navRight">My Profile</a>
+            
+            <a href="#" id="logout">Logout</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="cursor"></div>
+  <div class="cursor2"></div>
+
+  <a href="ChatBott.html" class="chatbot-button" title="Chat with us!">
+    🤖
+  </a>
+  
+
+  <main data-barba = "container" data-barba-namespace = "home" class = "container">
+      <div class="video">
+        <video autoplay loop muted src="videos/Workout-logger.mp4"></video>
+      </div>
+
+      <div id ="main">
+        <div id ="page1">
+          <h1>Track the Grind. See the Gains.</h1>
+          <h2>Stay consistent, log your workout, and watch your progress turn into power.</h2>
+        </div>
+
+        <div class="page2">
+          <h1>Top Reasons to Track Your Workout</h1>
+
+          <div class="card-container">
+            <div class="card" id="card1">
+
+              <div class="overlay">
+                <h2>Progress Monitoring</h2>
+                <p>See your strength, endurance, and skills improve clearly over time.</p>
+              </div>
+            </div>
+
+            <div class="card" id="card2">
+
+              <div class="overlay">
+                <h2>Better Goal Setting</h2>
+                <p>Adjust your training with realistic, focused goals based on your performance.</p>
+              </div>
+            </div>
+
+            <div class="card" id="card3">
+
+              <div class="overlay">
+                <h2>Accountability and Consistency</h2>
+                <p>Build habits and stay motivated by seeing your workout history grow.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      <div class="page3">
+        <div class="logger-container">
+          <h1>Workout Logger</h1>
+        <form id="logForm">
+          <input type="date" id="date" required />
+          <input type="text" id="exercise" placeholder="Exercise Name" required />
+          <input type="number" id="sets" placeholder="Sets" required min="1" />
+          <input type="number" id="reps" placeholder="Reps" required min="1" />
+          <input type="number" id="weight" placeholder="Weight (kg)" required min="0" />
+          <button type="submit">Add to Log</button>
+        </form>
+    
+        <section class="log-display">
+          <h2>Workout History</h2>
+          <table id="logTable">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Exercise</th>
+                <th>Sets</th>
+                <th>Reps</th>
+                <th>Weight (kg)</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="logBody"></tbody>
+          </table>
+        </section>
+        </div>
+      </div>
+
+      <div class="page4">
+        <footer>
+          <div class="footer-container">
+            <div class="footer-brand">
+                <h2>CoreNest</h2>
+                <p>AI-powered workout plans to push your potential. Strength training, mobility, nutrition – all at one place.</p>
+            </div>
+        
+             <div class="footer-section">
+          <h3>Explore</h3>
+          <ul class = "unordered">
+            <li class = "footer-list"><a href="index.html">Home</a></li>
+            <li class = "footer-list"><a href="Generate.html">Workout Generator</a></li>
+            <li class = "footer-list"><a href="NutriitionCenter.html">Nutrition Tips</a></li>
+            <li class = "footer-list"><a href="WeightLogger.html">Weight Tracker</a></li>
+            <li class = "footer-list"><a href="WorkoutLoggerr.html">Workout Tracker</a></li>
+            <li class = "footer-list"><a href="ChatBott.html">Ask CoreNest</a></li>
+          </ul>
+        </div>
+      
+        <div class="footer-section">
+          <h3>Workouts</h3>
+          <ul>
+            <li class = "footer-list"><a href="Chestt.html">Chest</a></li>
+            <li class = "footer-list"><a href="Shoulders.html">Shoulder</a></li>
+            <li class = "footer-list"><a href="Backk.html">Back</a></li>
+            <li class = "footer-list"><a href="Armss.html">Arms</a></li>
+            <li class = "footer-list"><a href="Legs.html">Legs</a></li>
+            <li class = "footer-list"><a href="Abs.html">Abs</a></li>
+          </ul>
+        </div>
+        
+            <div class="footer-section footer-newsletter">
+              <h3>Join the Squad</h3>
+              <form>
+                <input type="email" placeholder="Electronic Mail" required />
+                <button type="submit">Subscribe</button>
+              </form>
+              <div class="footer-social" style="margin-top: 15px;">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+        
+          <div class="footer-bottom">
+            &copy; 2025 CoreNest. Built with reps, rest and code 💪
+          </div>
+        </footer>
+      </div>
+      </div>
+   </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js" integrity="sha512-f6bQMg6nkSRw/xfHw5BCbISe/dJjXrVGfz9BSDwhZtiErHwk7ifbmBEtF9vFW8UNIQPhV2uEFVyI/UHob9r7Cw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js" integrity="sha512-AcqPGqrrAEtEwe+ADO5R8RbdFi7tuU7b/A2cJJH0Im0D18NRk5p5s4B3E5PMuO81KFw0ClN7J5SHVUJz7KOb0A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="WorkoutLogger.js"></script>
+</body>
+</html>

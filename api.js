@@ -1,0 +1,2 @@
+async function api(path,method='GET',body){const response=await fetch('/api'+path,{method,headers:{'Content-Type':'application/json'},...(body===undefined?{}:{body:JSON.stringify(body)})});const data=await response.json();if(!response.ok){if(response.status===401&&!path.startsWith('/auth/')&&path!='/me')location.href='login.html';throw Error(data.error||'Request failed');}return data;}
+function reportError(e){alert(e.message);}

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="Generate.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <h1 class="logo">CoreNest</h1>
+      </div>
+
+      <input type = "checkbox" id = "click">
+      <label for = "click" class = "check">
+        <i class="fa-solid fa-bars"></i>
+      </label>
+
+      <div class="nav-right">
+        <a href="Reviews.html" class = "navRight">Testimonials</a>
+        <a href="Featuress.html" class = "navRight">Features</a>
+        <a href="WeightLogger.html" class = "navRight">Progress Tracker</a>
+        <a href="WorkoutLoggerr.html" class = "navRight">Log Workouts</a>
+
+        <div class="profile-menu">
+          <img src="images/icons8-human-head-48.png" alt="Profile" class="profile-pic" id="profileToggle">
+          <div class="dropdown" id="profileDropdown">
+            <a href="profile.html" id = "my-profile" class = "navRight">My Profile</a>
+            
+            <a href="#" id="logout">Logout</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="cursor"></div>
+  <div class="cursor2"></div>
+
+  <a href="ChatBott.html" class="chatbot-button" title="Chat with us!">
+    🤖
+  </a>
+
+  <main>
+    <div class="video">
+      <video autoplay loop muted src="videos/6390169-uhd_3840_2160_25fps.mp4"></video>
+    </div>
+
+    <div id="main">
+      <div id="page1">
+        <h1>Personalized Workout Plan.</h1>
+        <h2>Tell us about your goals and setup — we'll craft the perfect workout just for you.</h2>
+      </div>
+
+      <div id="page2">
+        <h1>FILL OUT THE FORM</h1>
+        <div class="form">
+          <form id="workoutForm">
+            <label for="height">Height (in cm):</label>
+            <input type="number" id="height" name="height" placeholder="e.g. 175" required>
+      
+            <label for="weight">Weight (in kg):</label>
+            <input type="number" id="weight" name="weight" placeholder="e.g. 70" required>
+      
+            <label for="experience">Experience Level:</label>
+            <select id="experience" name="experience" required>
+              <option value="" disabled selected>Select</option>
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="pro">Advanced</option>
+            </select>
+      
+            <label for="break">Have you taken a recent break?</label>
+            <select id="break" name="break" required>
+              <option value="" disabled selected>Select</option>
+              <option value="yes">Yes</option>
+              <option value="no">No</option>
+            </select>
+      
+            <label for="location">Preferred Workout Location:</label>
+            <select id="location" name="location" required>
+              <option value="" disabled selected>Select</option>
+              <option value="home">Home</option>
+              <option value="gym">Gym</option>
+            </select>
+      
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required>
+              <option value="" disabled selected>Select</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="other">Other</option>
+            </select>
+      
+            <button type="submit">Generate Recommendation</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="page3">
+        <div class="scroller">
+          <div class="scroller1">
+            <h4>YOUR BODY.</h4>
+            <h4>YOUR GOALS.</h4>
+            <h4>YOUR PLANS.</h4>
+          </div>
+          <div class="scroller1">
+            <h4>YOUR BODY.</h4>
+            <h4>YOUR GOALS.</h4>
+            <h4>YOUR PLANS.</h4>
+          </div>
+        </div>
+
+        <div class="main-main">
+          <div class="recommendation-card" id="recommendationContainer"></div>
+        </div>
+
+        <div class="btn">
+          <button id="generateWorkout" class = "generator">Generate Workout</button>
+        </div>
+      </div>
+
+      <div class="page4">
+        <div id="workoutResult" class="workout-output" style="display: none;"></div>
+      </div>
+
+      <div class="page5">
+        <div class="div"></div>
+        <h1>WHAT ARE YOU WAITING FOR</h1>
+          <button class = "page5Before">
+            <a href="WeightLogger.html">Log Your Weight</a>
+          </button>
+      </div>
+
+      <div class="page6">
+        <footer>
+          <div class="footer-container">
+            <div class="footer-brand">
+                <h2>CoreNest</h2>
+                <p>AI-powered workout plans to push your potential. Strength training, mobility, nutrition – all at one place.</p>
+            </div>
+        
+             <div class="footer-section">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Generate.html">Workout Generator</a></li>
+            <li><a href="NutriitionCenter.html">Nutrition Tips</a></li>
+            <li><a href="WorkoutLoggerr.html">Weight Tracker</a></li>
+            <li><a href="WorkoutLoggerr.html">Workout Tracker</a></li>
+            <li><a href="ChatBott.html">Ask CoreNest</a></li>
+          </ul>
+        </div>
+      
+        <div class="footer-section">
+          <h3>Workouts</h3>
+          <ul>
+            <li><a href="Chestt.html">Chest</a></li>
+            <li><a href="Shoulders.html">Shoulder</a></li>
+            <li><a href="Backk.html">Back</a></li>
+            <li><a href="Armss.html">Arms</a></li>
+            <li><a href="Legs.html">Legs</a></li>
+            <li><a href="Abs.html">Abs</a></li>
+          </ul>
+        </div>
+        
+            <div class="footer-section footer-newsletter">
+              <h3>Join the Squad</h3>
+              <form>
+                <input type="email" placeholder="Electronic Mail" required />
+                <button type="submit">Subscribe</button>
+              </form>
+              <div class="footer-social" style="margin-top: 15px;">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+        
+          <div class="footer-bottom">
+            &copy; 2025 CoreNest. Built with reps, rest and code 💪
+          </div>
+        </footer> 
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js" integrity="sha512-f6bQMg6nkSRw/xfHw5BCbISe/dJjXrVGfz9BSDwhZtiErHwk7ifbmBEtF9vFW8UNIQPhV2uEFVyI/UHob9r7Cw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js" integrity="sha512-AcqPGqrrAEtEwe+ADO5R8RbdFi7tuU7b/A2cJJH0Im0D18NRk5p5s4B3E5PMuO81KFw0ClN7J5SHVUJz7KOb0A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="Generate.js"></script>
+</body>
+</html>

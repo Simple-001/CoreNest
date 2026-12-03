@@ -1,0 +1,1 @@
+api('/me').then(u=>document.getElementById('account').textContent=u.name+' — '+u.email).catch(()=>location.href='login.html');document.getElementById('logout').onclick=async()=>{try{await api('/auth/logout','POST',{});location.href='login.html';}catch(e){reportError(e);}};

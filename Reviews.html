@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="Reviews.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="nav-left">
+        <h1 class="logo">CoreNest</h1>
+      </div>
+
+      <input type = "checkbox" id = "click">
+      <label for = "click" class = "check">
+        <i class="fa-solid fa-bars"></i>
+      </label>
+
+      <div class="nav-right">
+        <a href="Reviews.html" class = "navRight">Testimonials</a>
+        <a href="Featuress.html" class = "navRight">Features</a>
+        <a href="WeightLogger.html" class = "navRight">Progress Tracker</a>
+        <a href="WorkoutLoggerr.html" class = "navRight">Log Workouts</a>
+
+        <div class="profile-menu">
+          <img src="images/icons8-human-head-48.png" alt="Profile" class="profile-pic" id="profileToggle">
+          <div class="dropdown" id="profileDropdown">
+            <a href="profile.html" id = "my-profile" class = "navRight">My Profile</a>
+            
+            <a href="#" id="logout">Logout</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="cursor"></div>
+  <div class="cursor2"></div>
+
+  <a href="ChatBott.html" class="chatbot-button" title="Chat with us!">
+    🤖
+  </a>
+
+  <main>
+    <div class="video">
+      <video autoplay loop muted src="videos/Reviews.mp4"></video>
+    </div>
+
+    <div id="main">
+      <div id="page1">
+        <h1>Your Progress, Their Words.</h1>
+        <h2>See what others are saying about their fitness journey with us.</h2>
+      </div>
+
+      <div id="page2">
+
+        <div class="scroller">
+          <div class="scroller1">
+            <h4>FUELED BY FEEDBACK.</h4>
+            <h4>DRIVEN BY RESULTS.</h4>
+          </div>
+          <div class="scroller1">
+            <h4>FUELED BY FEEDBACK.</h4>
+            <h4>DRIVEN BY RESULTS.</h4>
+          </div>
+        </div>
+
+        <p class = "para">"I used to struggle with consistency, but this platform changed the game for me. The personalized plans actually fit my schedule. I'm down 8kg and feeling stronger every day!"<br>
+        -Bhawpreet Singh</p>
+        <img class = "colon" src="images/ChatGPT Image Apr 16, 2025, 06_39_31 PM.png" alt="">
+        <img class = "colon2" src="images/coon2.png" alt="">
+      </div>
+
+      <div id="page3">
+        <div class="container">
+          <h1>Leave a Review</h1>
+          
+          <section class="review-form">
+            <form id="review-form">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <textarea id="review" placeholder="Write your review..." required></textarea>
+                <label for="rating">Rate the app:</label>
+                <select id="rating" required>
+                <option value="5">⭐⭐⭐⭐⭐</option>
+                <option value="4">⭐⭐⭐⭐</option>
+                <option value="3">⭐⭐⭐</option>
+                <option value="2">⭐⭐</option>
+                <option value="1">⭐</option>
+            </select>
+                <button id = "submit" type="submit">Submit Review</button>
+            </form>
+            </section><br>
+        </div>
+
+          <section class="reviews">
+             <div id="user-reviews">
+             </div>
+          </section>
+      </div>
+
+      <div id="page4">
+        <footer>
+          <div class="footer-container">
+            <div class="footer-brand">
+                <h2>CoreNest</h2>
+                <p>AI-powered workout plans to push your potential. Strength training, mobility, nutrition – all at one place.</p>
+            </div>
+        
+             <div class="footer-section">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Generate.html">Workout Generator</a></li>
+            <li><a href="NutriitionCenter.html">Nutrition Tips</a></li>
+            <li><a href="WeightLogger.html">Weight Tracker</a></li>
+            <li><a href="WorkoutLoggerr.html">Workout Tracker</a></li>
+            <li><a href="ChatBott.html">Ask CoreNest</a></li>
+          </ul>
+        </div>
+      
+        <div class="footer-section">
+          <h3>Workouts</h3>
+          <ul>
+            <li><a href="Chestt.html">Chest</a></li>
+            <li><a href="Shoulders.html">Shoulder</a></li>
+            <li><a href="Backk.html">Back</a></li>
+            <li><a href="Armss.html">Arms</a></li>
+            <li><a href="Legs.html">Legs</a></li>
+            <li><a href="Abs.html">Abs</a></li>
+          </ul>
+        </div>
+        
+            <div class="footer-section footer-newsletter">
+              <h3>Join the Squad</h3>
+              <form>
+                <input type="email" placeholder="Electronic Mail" required />
+                <button type="submit">Subscribe</button>
+              </form>
+              <div class="footer-social" style="margin-top: 15px;">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+        
+          <div class="footer-bottom">
+            &copy; 2025 CoreNest. Built with reps, rest and code 💪
+          </div>
+        </footer>
+      </div>
+    </div>
+  </main>
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js" integrity="sha512-f6bQMg6nkSRw/xfHw5BCbISe/dJjXrVGfz9BSDwhZtiErHwk7ifbmBEtF9vFW8UNIQPhV2uEFVyI/UHob9r7Cw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js" integrity="sha512-AcqPGqrrAEtEwe+ADO5R8RbdFi7tuU7b/A2cJJH0Im0D18NRk5p5s4B3E5PMuO81KFw0ClN7J5SHVUJz7KOb0A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="Reviews.js"></script>
+</body>
+</html>

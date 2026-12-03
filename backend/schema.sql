@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS users (id serial PRIMARY KEY, name text NOT NULL, email text UNIQUE NOT NULL, password_hash text NOT NULL);
+CREATE TABLE IF NOT EXISTS weight_logs (user_id integer REFERENCES users ON DELETE CASCADE, date date NOT NULL, weight numeric NOT NULL CHECK(weight > 0), PRIMARY KEY(user_id,date));
+CREATE TABLE IF NOT EXISTS workout_logs (id serial PRIMARY KEY, user_id integer NOT NULL REFERENCES users ON DELETE CASCADE, date date NOT NULL, exercise text NOT NULL, sets integer NOT NULL CHECK(sets>0), reps integer NOT NULL CHECK(reps>0), weight numeric NOT NULL CHECK(weight>=0));
+CREATE TABLE IF NOT EXISTS fitness_profiles (user_id integer PRIMARY KEY REFERENCES users ON DELETE CASCADE, height numeric NOT NULL CHECK(height>0), weight numeric NOT NULL CHECK(weight>0), experience text NOT NULL, location text NOT NULL, break_status text NOT NULL, gender text NOT NULL, goal text NOT NULL);
+CREATE TABLE IF NOT EXISTS reviews (user_id integer PRIMARY KEY REFERENCES users ON DELETE CASCADE, name text NOT NULL, review text NOT NULL, rating integer NOT NULL CHECK(rating BETWEEN 1 AND 5));
